@@ -63,3 +63,37 @@ TRADE or HOLD (default HOLD if no edge)
 ### Decision
 **HOLD.** Day 1 of bot. No edge yet — no confirmed entry signals, NFP Friday looms, market extended. Watch energy/industrials for pullback entries this week. Patience > activity.
 
+## 2026-05-06 — Pre-market Research
+
+### Account
+- Equity: $100,000
+- Cash: $100,000 (100%)
+- Buying power: $200,000
+- Daytrade count: 0
+- Positions: none / Open orders: none
+
+### Market Context
+- WTI / Brent: $101.26 / $106.38 (-3.07% / -3.17%); pulled back from May 5 spike to $114 on Strait of Hormuz tensions
+- S&P 500 futures: ESM6 ~7,303 (+0.22%); near record highs (range 7,304-7,314)
+- VIX: 17.38 (May 5 close, -4.98%); calm regime, fading from spike
+- Today's catalysts: ADP miss (62K vs 79K est), Initial Claims 189K (vs 205K est) → labor softening; oil collapse pressuring energy
+- Earnings (May 6, timing mixed): ARM, NVAX, BYND, APP
+- Economic calendar (week): Today ADP/Claims; Thu Productivity; **Fri NFP (Apr)**; Tue May 12 CPI; Wed May 13 PPI
+- Sector momentum YTD: Energy +38% (dominant), Industrials, Staples, Materials leading; Tech/Discretionary/Comms/Financials lagging; Real Estate + Utilities improving
+
+### Trade Ideas
+1. XLE — Energy YTD leader but oil down ~3% today on Mideast de-escalation hopes; wait for stabilization. Entry on hold $98-100, stop -7%, target +15%. Watch only today.
+2. XLI — Industrials in leading quadrant, AI infra + defense tailwind; entry on breakout, stop -7%, target +15%. Watch only.
+3. XLP — Consumer Staples leading defensive bid as VIX faded but tape extended; entry on dip, stop -7%, target +12%. Watch only.
+
+### Risk Factors
+- NFP Friday — softer ADP + Claims sets up dovish setup but headline risk into close
+- S&P at record highs (7,300+); Goldman froth warning past 7,100 still in play
+- Oil dropped 3% today — energy sector single-day pullback risk; don't catch falling knife pre-NFP
+- CPI Tue May 12 + PPI Wed May 13 — inflation prints next week; positioning into them is risk
+- Account fresh, $0 deployed — first trade must be high-conviction with confirmed entry
+- Mideast tail risk remains (oil could re-spike); keeps energy choppy
+
+### Decision
+**HOLD.** Day 2 of bot, still no positions. Energy mid-flush on oil pullback; do not chase. Tape extended into NFP Friday + CPI/PPI next week. Wait for: (a) energy stabilization above $100 WTI for XLE entry, or (b) post-NFP confirmation in industrials. Patience > activity.
+
