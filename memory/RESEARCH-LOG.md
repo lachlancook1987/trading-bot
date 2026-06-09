@@ -63,3 +63,36 @@ TRADE or HOLD (default HOLD if no edge)
 ### Decision
 **HOLD.** Day 1 of bot. No edge yet — no confirmed entry signals, NFP Friday looms, market extended. Watch energy/industrials for pullback entries this week. Patience > activity.
 
+## 2026-06-09 — Pre-market Research
+
+### Account
+- Equity: **$2.54** (account not funded vs $10k baseline — UNTRADEABLE)
+- Cash: $2.54
+- Buying power: $2.54
+- Daytrade count: 0
+- Positions: none / Open orders: none
+- Note: `ALPACA_ENDPOINT` env missing `/v2` suffix; overrode locally to call API.
+
+### Market Context
+- WTI / Brent: ~$91 / ~$94 (Brent -10% past month — oil rolling over)
+- S&P 500 futures: ESM26 ~7,434 (+0.25%) premarket; index near record highs (~7,400-7,600 range early June)
+- VIX: 18.92 (prev close 20.29, day low 18.92) — vol cracking lower after intraday spike
+- Today's catalysts: AI build-out / capex theme still dominant; positioning ahead of CPI tomorrow
+- Earnings before open: ASO, SJM, SAIL, UNFI (none broad-tape-moving)
+- Economic calendar this week: **Wed Jun 10 CPI 8:30**, **Thu Jun 11 PPI + Initial Claims 8:30**, FOMC next week Jun 16-17
+- Sector momentum YTD: Energy +26%, Staples +10%, Industrials +9% (best); Financials worst, big tech names IT/WDAY/APP/INTU down 40%+
+
+### Trade Ideas
+1. None — capital constraint binds. Watchlist for when account is funded: XLE (energy leader, but oil rolling — wait for $90 hold), CAT (industrials base breakout), MRNA (best-perf S&P stock +68% YTD — wait for pullback).
+2. Pre-CPI: avoid initiating regardless of cash level. Tomorrow's print is the catalyst.
+
+### Risk Factors
+- **Capital insufficient to execute any rule-compliant trade** ($2.54 vs $10k baseline)
+- CPI tomorrow 8:30 ET — single biggest tape risk this week; positioning into it is a coin-flip
+- Oil broke down 10% on the month — Energy YTD leadership could reverse
+- SPX at/near record highs — pullback risk
+- Big tech leadership cracking (INTU -45%, APP -44%, WDAY -40% YTD) — rotation alert
+
+### Decision
+**HOLD.** Two independent reasons: (1) account funded with only $2.54, no rule-compliant trade is sizable; (2) CPI tomorrow + PPI/Claims Thursday — no edge to take headline risk pre-print. Patience > activity. Flag funding gap to operator.
+
